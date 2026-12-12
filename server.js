@@ -32,7 +32,7 @@ html,body,iframe{width:100%;height:100%;border:0;overflow:hidden}
 </style>
 </head>
 <body>
-<iframe src="https://past-drinking-kingston-yearly.trycloudflare.com"></iframe>
+<iframe src="https://green-voted-reconstruction-organizer.trycloudflare.com"></iframe>
 </body>
 </html>`);
   });
